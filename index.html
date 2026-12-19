@@ -1497,24 +1497,25 @@ const PROJECTS = [
   },
   {
     id: 'smart-home-iot-simulator',
-    name: 'Domus — 3D Smart Home Digital Twin',
+    name: 'Smart Home++',
     year: '2026',
     category: 'fullstack-cloud',
-    categoryLabel: 'IoT, Cloud & 3D Simulation',
+    categoryLabel: 'IoT, Cloud & Connected Living',
     research: false,
     isNewGithub: true,
     featured: false,
-    stack: ['Three.js', 'JavaScript', 'MQTT', 'AWS IoT Core', 'AWS Lambda', 'Timestream'],
-    shortDesc: 'Interactive 3D smart-home simulator with ESP32 devices, MQTT, a simulated AWS IoT/Lambda/Timestream pipeline and Grafana-style dashboards.',
-    fullDesc: 'Domus is an interactive 3D digital twin of a smart home, built as an M2 SDSI Cloud & IoT mini-project: a house with a living room, garden and garage that you can walk around in, with clickable devices and quick controls. A second page acts as a remote Grafana-style client — statistics, charts, every automation setting, MQTT/CloudWatch logs and a CCTV viewer — connected to the simulator through BroadcastChannel. The architecture mirrors a real IoT stack: ESP32 nodes publish over a simulated AWS IoT Core MQTT broker, IoT rules route topics into a device shadow, Timestream, S3, DynamoDB and SNS, and a Lambda runtime handles intrusion alerts, comfort/thermostat hysteresis, garden irrigation, garage-blind motion automation and face-based access. It also keeps two live MQTT links to a real ESP32 — AWS IoT Core for telemetry and HiveMQ for retained states and /set commands shared with Sinric / Google Home — and can bridge an IP camera to a FaceCam face-recognition service to open the garage for allowed faces. Deliberately honest about what is simulated (soil, daylight, PIR samples) versus what must come from real sensors.',
+    stack: ['ESP32', 'AWS IoT Core', 'AWS Lambda', 'Amazon Rekognition', 'Blynk', 'Three.js'],
+    shortDesc: 'A complete connected-house system — ESP32 hardware, an AWS IoT/Lambda/Rekognition cloud pipeline, Blynk and Google Home control, CloudWatch/Grafana monitoring, and an interactive 3D twin.',
+    fullDesc: 'Smart Home++ ("the house of tomorrow") is the SDSI Cloud & IoT final project of Group AccioCloud (Houssem Eddine Magra, Nada Boulakroune and Brahim Redouane Lebad). It brings the whole IoT chain together rather than just its simulation: a physical house built around an ESP32 DevKit V4 with DHT11/DHT22, PIR and LDR sensors, door/window contacts and relays driving the lamp, radiators, air conditioning, curtains, garden irrigation and garage blinds — paired with a Wokwi twin and a walkable 3D web simulator. Readings travel over Wi-Fi/MQTT to AWS IoT Core, where IoT Rules route them into Lambda decision logic for intrusion detection, thermostat hysteresis, comfort alerts, irrigation, garage-blind automation and face access, with CloudWatch, S3, DynamoDB and Timestream storage, SNS notifications and Grafana on EC2 for monitoring. The inhabitant can control the same state from a Blynk mobile/web app, a browser dashboard, the 3D scene, or by voice through Google Home and Sinric Pro. Garage entry is authorised by Amazon Rekognition face recognition fed by an IP camera. The work spans four functional groups — security & surveillance, climate & comfort, environment & lighting and the smart garden — and confronts genuine integration problems: X.509 device authentication, state synchronisation across several interfaces, retained MQTT states, consent and safety in face recognition, and the difference between a metric existing in CloudWatch and a Grafana panel actually displaying it.',
     highlights: [
-      'Walkable Three.js house with clickable ESP32 devices: security/PIR sensors, thermostat driving radiators + AC, smart-garden soil and valve, garage blinds, CCTV and face-gated access',
-      'Simulated AWS IoT Core broker, IoT rules, Lambda runtime and Timestream/S3/DynamoDB storage, paired with a linked Grafana-style dashboard page',
-      'Dual real MQTT links (AWS IoT Core + HiveMQ) with Google Home/Sinric sync, plus an optional IP-camera FaceCam bridge for face-based garage entry'
+      'End-to-end system: ESP32 prototype + Wokwi twin + interactive 3D simulator sharing one AWS IoT Core MQTT topic space and Lambda decision layer',
+      'Four control surfaces kept in sync — Blynk mobile/web, browser dashboard, 3D scene and Google Home voice via Sinric Pro',
+      'Amazon Rekognition face-gated garage access, CloudWatch-to-Grafana monitoring on EC2, and SNS alerts for intrusions, comfort and access events'
     ],
     links: [
       { label: 'GitHub Repo', url: 'https://github.com/theredcap1/smart-home-iot-simulator' },
-      { label: 'Live Site', url: 'https://smart-home-iot-simulator.web.app' }
+      { label: 'Live Site', url: 'https://smart-home-iot-simulator.web.app' },
+      { label: 'Report (PDF)', url: 'https://github.com/theredcap1/smart-home-iot-simulator/blob/main/Smart_Home_Plus_Plus_Report_with_images.pdf' }
     ]
   },
   {
