@@ -20,8 +20,8 @@ A site-wide segmented switch in the header (persisted in `localStorage`) retunes
 
 ## Features
 
-- **Consultative, no-gadget interactions**: filter chips + search, cards/spec-table view switch, project deep-dive modal, venture tabs, certificate lightbox, toasts — no intro curtains, typewriters, cursors, marquees or confetti.
-- **Complete 26-project catalog** covering AI/ML research, diagnostics &amp; AI tooling (TRIA, Clinical Risk Modeling, Lung Nodule Detection in CT Images, NTIC Telecom BI, ChargeOps AI &amp; Sys, Sam Code), vision (Handzy, DAC), AI gesture & EdTech (TechGraden), mobile & desktop (ItFits, Penguin Deals, Nexus NFC, NaviJam, QR generator), full-stack & distributed systems (Rif Connect 2.0, AWS-Master, Hedwig, Al-Amira, Online Store API, Kafka, gRPC…).
+- **Consultative, no-gadget interactions**: domain + agentic filter chips + search, cards/spec-table view switch, project deep-dive modal, venture tabs, certificate lightbox, toasts — no intro curtains, typewriters, cursors, marquees or confetti.
+- **Complete 26-project catalog** covering AI/ML research, diagnostics &amp; AI tooling (TRIA, Clinical Risk Modeling, Lung Nodule Detection in CT Images, NTIC Telecom BI, ChargeOps AI &amp; Sys, Sam Code), vision (Handzy, DAC), AI gesture & EdTech (TechGraden), full stack & distributed (ItFits, Penguin Deals, Nexus NFC, NaviJam, QR generator, Rif Connect 2.0, AWS-Master, Hedwig, Al-Amira, Online Store API, Kafka, gRPC…).
 - **Trilingual interface (EN / FR / AR with RTL support)** and `prefers-reduced-motion` support.
 - **SEO basics**: canonical URL, Open Graph tags, and JSON-LD `Person` structured data.
 - **CV**: the primary CV ships as **`Houssem_Eddine_Magra_Academic_CV.pdf`** — the header button and hero CTA open it directly in a new tab. Legacy `cv.html`, `Houssem_Eddine_Magra_CV.pdf` and `houssemos.html` remain in the repo for reference.

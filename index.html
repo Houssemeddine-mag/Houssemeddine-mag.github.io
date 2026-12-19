@@ -667,7 +667,7 @@ function certImgFallback(img) {
           </div>
           <div class="flex flex-wrap gap-2 pt-4">
             <button type="button" data-jump="featured" class="chip text-[11.5px]">Flagship builds · 8</button>
-            <button type="button" data-jump="fullstack-cloud" class="chip text-[11.5px]">Full-stack &amp; cloud · 9</button>
+            <button type="button" data-jump="fullstack-cloud" class="chip text-[11.5px]">Full stack &amp; distributed · 14</button>
           </div>
         </div>
 
@@ -754,8 +754,8 @@ function certImgFallback(img) {
         </span>
         <button type="button" data-filter="ai-ml" class="chip" aria-pressed="false" data-i18n="filterAi">AI, NLP &amp; data · 9</button>
         <button type="button" data-filter="vision" class="chip" aria-pressed="false" data-i18n="filterVision">Vision &amp; 3D · 3</button>
-        <button type="button" data-filter="mobile-desktop" class="chip" aria-pressed="false" data-i18n="filterMobile">Mobile &amp; desktop · 5</button>
-        <button type="button" data-filter="fullstack-cloud" class="chip" aria-pressed="false" data-i18n="filterFull">Full-stack &amp; distributed · 9</button>
+        <button type="button" data-filter="fullstack-cloud" class="chip" aria-pressed="false" data-i18n="filterFull">Full stack &amp; distributed · 14</button>
+        <button type="button" data-filter="agentic" class="chip" aria-pressed="false" data-i18n="filterAgentic">Agentic · 3</button>
       </div>
       <div class="relative lg:ml-auto lg:w-64 shrink-0">
         <svg class="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" style="color:var(--ink-3)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
@@ -1308,6 +1308,7 @@ const PROJECTS = [
     research: false,
     isNewGithub: false,
     featured: true,
+    agentic: true,
     stack: ['Electron', 'React', 'Monaco Editor', 'Node.js', 'Python', 'OpenAI API'],
     shortDesc: 'Cross-platform desktop code editor built on Monaco Editor with integrated terminal, AI coding assistant, Jupyter support, and PyPI CLI agent.',
     fullDesc: 'Open-source cross-platform desktop code editor built with Electron, React, and Monaco Editor (the engine powering VS Code). Features syntax highlighting for 100+ languages, an integrated terminal (xterm.js + node-pty), an AI-powered coding assistant via OpenAI, a plugin marketplace, Jupyter notebook support, and automated CI/CD builds for Windows, macOS, and Linux. Accompanied by samcode-cli, an installable Python CLI coding agent (pip install samcode-cli).',
@@ -1325,7 +1326,7 @@ const PROJECTS = [
     id: 'itfits',
     name: 'ItFits — 360° AI Interior Studio',
     year: '2026',
-    category: 'mobile-desktop',
+    category: 'fullstack-cloud',
     categoryLabel: 'Mobile AI & 360° Spatial Capture',
     research: false,
     isNewGithub: false,
@@ -1459,6 +1460,7 @@ const PROJECTS = [
     research: false,
     isNewGithub: true,
     featured: false,
+    agentic: true,
     stack: ['Node.js', 'Chrome MV3', 'WebSocket', 'OpenCode Zen', 'AWS CLI', 'CloudShell'],
     shortDesc: 'Browser-native AWS agent that reads the live console through Chrome DevTools Protocol and drives approval-gated cloud actions via 53 UI adapters and every AWS CLI operation.',
     fullDesc: 'A browser-native AWS engineering agent that attaches to the logged-in AWS console tab, reads page state through the Chrome DevTools Protocol (including shadow DOM and same-origin iframes), and lets an LLM interpret plain-English requests with no keyword or regex intents. Fifty-three guided UI action adapters cover EC2, Lambda, S3, IAM, RDS, DynamoDB, CloudWatch and more, while a local botocore-derived reference exposes all 456 AWS services and ~20,800 operations through four generic, host-validated CLI actions. A local HTTP + WebSocket bridge drives an external chat terminal with live account, billing and usage panels; free public AWS pricing data powers verified cost estimates. Every mutating step is re-read against the live console, pinned to the active region, verified after execution, and gated by a hard spend cap, typed confirmation for destructive actions, and an append-only redacted audit trail. Planning runs through OpenCode Zen or OpenRouter with an in-app model picker.',
@@ -1475,7 +1477,7 @@ const PROJECTS = [
     id: 'nexus-nfc',
     name: 'NFC Nexus Lab (Nexus NFC)',
     year: '2026',
-    category: 'mobile-desktop',
+    category: 'fullstack-cloud',
     categoryLabel: 'Desktop NFC Workbench & Android Bridge',
     research: false,
     isNewGithub: true,
@@ -1501,6 +1503,7 @@ const PROJECTS = [
     research: false,
     isNewGithub: true,
     featured: false,
+    agentic: true,
     stack: ['TypeScript', 'React', 'Node.js', 'OpenMail', 'OpenRouter', 'SMTP/IMAP'],
     shortDesc: 'Dark, monochrome mail agent that writes emails individually (AI-adapted per recipient) or as a single CC letter, with separate sent/received local mailboxes.',
     fullDesc: 'A dark, monochrome mail agent with an owl-and-letter mark that writes and sends email either individually — one AI-adapted letter per recipient — or as a single CC letter, and stores what it sends and receives in separate local mailboxes. The React web app offers a five-page flow (Setup, Compose, Sent, Received, Settings): a live preview pane shows the exact draft that will be sent, while an explicit "Adjust with AI" action personalizes each recipient using optional web research on their professional background. AI guardrails enforce a formal structure and prohibit slang, emojis and invented names; research is treated as untrusted data and gender is never guessed. The Node server supports OpenAI, Anthropic, Gemini, OpenRouter, Ollama, Hugging Face and custom OpenAI-compatible endpoints. Mail transport uses a hosted OpenMail inbox with SPF/DKIM/DMARC preconfigured, local Mailpit via Docker Compose, or your own SMTP/IMAP server — Gmail is send-only and never read.',
@@ -1517,7 +1520,7 @@ const PROJECTS = [
     id: 'penguin-deals',
     name: 'Penguin Deals',
     year: '2025',
-    category: 'mobile-desktop',
+    category: 'fullstack-cloud',
     categoryLabel: 'Mobile E-Commerce & Deals',
     research: false,
     isNewGithub: true,
@@ -1582,7 +1585,7 @@ const PROJECTS = [
     id: 'navijam',
     name: 'NaviJam — 15 km Traffic Radar',
     year: '2025',
-    category: 'mobile-desktop',
+    category: 'fullstack-cloud',
     categoryLabel: 'Geospatial Mobile & Telemetry',
     research: false,
     isNewGithub: false,
@@ -1793,7 +1796,7 @@ const PROJECTS = [
     id: 'qr-generator',
     name: 'Universal QR Code Generator',
     year: '2024',
-    category: 'mobile-desktop',
+    category: 'fullstack-cloud',
     categoryLabel: 'Cross-Platform Mobile Utility',
     research: false,
     isNewGithub: false,
@@ -1831,7 +1834,7 @@ const I18N = {
     workSubRes: 'Grouped by domain, with supervision and methods noted — every repository and notebook below is public.',
     viewCards: 'Cards', viewTable: 'Table',
     filterAll: 'All · 26', filterFlagship: 'Flagship · 8', filterResearch: 'Research studies · 7',
-    filterAi: 'AI, NLP &amp; data · 9', filterVision: 'Vision &amp; 3D · 3', filterMobile: 'Mobile &amp; desktop · 5', filterFull: 'Full-stack &amp; distributed · 9',
+    filterAi: 'AI, NLP &amp; data · 9', filterVision: 'Vision &amp; 3D · 3', filterFull: 'Full stack &amp; distributed · 14', filterAgentic: 'Agentic · 3',
     resetFilters: 'Reset filters',
     thProject: 'Project', thDomain: 'Domain', thStack: 'Stack', thContext: 'Supervision / context', thLinks: 'Links',
     expHeading: 'Experience &amp; education', eduUc2: 'Université Constantine 2', langHeading: 'Languages',
@@ -1862,7 +1865,7 @@ const I18N = {
     workSubRes: 'Groupés par domaine, avec encadrement et méthodes — chaque dépôt et notebook ci-dessous est public.',
     viewCards: 'Cartes', viewTable: 'Tableau',
     filterAll: 'Tous · 26', filterFlagship: 'Phares · 8', filterResearch: 'Études de recherche · 7',
-    filterAi: 'IA, NLP &amp; data · 9', filterVision: 'Vision &amp; 3D · 3', filterMobile: 'Mobile &amp; desktop · 5', filterFull: 'Full-stack &amp; distribué · 9',
+    filterAi: 'IA, NLP &amp; data · 9', filterVision: 'Vision &amp; 3D · 3', filterFull: 'Full stack &amp; distribué · 14', filterAgentic: 'Agentique · 3',
     resetFilters: 'Réinitialiser',
     thProject: 'Projet', thDomain: 'Domaine', thStack: 'Stack', thContext: 'Encadrement / contexte', thLinks: 'Liens',
     expHeading: 'Expérience &amp; formation', eduUc2: 'Université Constantine 2', langHeading: 'Langues',
@@ -1893,7 +1896,7 @@ const I18N = {
     workSubRes: 'مصنّفة حسب المجال مع الإشراف والمناهج — كل مستودع ودفتر أدناه مفتوح.',
     viewCards: 'بطاقات', viewTable: 'جدول',
     filterAll: 'الكل · 26', filterFlagship: 'الرائدة · 8', filterResearch: 'دراسات بحثية · 7',
-    filterAi: 'ذكاء اصطناعي وبيانات · 9', filterVision: 'رؤية و 3D · 3', filterMobile: 'جوال وسطح المكتب · 5', filterFull: 'فول-ستاك وموزّع · 9',
+    filterAi: 'ذكاء اصطناعي وبيانات · 9', filterVision: 'رؤية و 3D · 3', filterFull: 'فول-ستاك وموزّع · 14', filterAgentic: 'وكلاء ذكيون · 3',
     resetFilters: 'إعادة التعيين',
     thProject: 'المشروع', thDomain: 'المجال', thStack: 'التقنيات', thContext: 'الإشراف / السياق', thLinks: 'روابط',
     expHeading: 'الخبرة والتعليم', eduUc2: 'جامعة قسنطينة 2', langHeading: 'اللغات',
@@ -2016,6 +2019,7 @@ function workList() {
       currentCategory === 'all' ||
       (currentCategory === 'featured' && p.featured) ||
       (currentCategory === 'research' && p.research) ||
+      (currentCategory === 'agentic' && p.agentic) ||
       p.category === currentCategory;
     if (!matchesCat) return false;
     if (!currentSearch) return true;
