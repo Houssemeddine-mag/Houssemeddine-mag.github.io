@@ -1497,7 +1497,7 @@ const PROJECTS = [
   },
   {
     id: 'smart-home-iot-simulator',
-    name: 'Smart Home IoT Simulator (3D)',
+    name: 'Domus — 3D Smart Home Digital Twin',
     year: '2026',
     category: 'fullstack-cloud',
     categoryLabel: 'IoT, Cloud & 3D Simulation',
@@ -1506,7 +1506,7 @@ const PROJECTS = [
     featured: false,
     stack: ['Three.js', 'JavaScript', 'MQTT', 'AWS IoT Core', 'AWS Lambda', 'Timestream'],
     shortDesc: 'Interactive 3D smart-home simulator with ESP32 devices, MQTT, a simulated AWS IoT/Lambda/Timestream pipeline and Grafana-style dashboards.',
-    fullDesc: 'An interactive 3D simulation of an M2 SDSI Cloud & IoT mini-project: a house with a living room, garden and garage that you can walk around in, with clickable devices and quick controls. A second page acts as a remote Grafana-style client — statistics, charts, every automation setting, MQTT/CloudWatch logs and a CCTV viewer — connected to the simulator through BroadcastChannel. The architecture mirrors a real IoT stack: ESP32 nodes publish over a simulated AWS IoT Core MQTT broker, IoT rules route topics into a device shadow, Timestream, S3, DynamoDB and SNS, and a Lambda runtime handles intrusion alerts, comfort/thermostat hysteresis, garden irrigation, garage-blind motion automation and face-based access. It also keeps two live MQTT links to a real ESP32 — AWS IoT Core for telemetry and HiveMQ for retained states and /set commands shared with Sinric / Google Home — and can bridge an IP camera to a FaceCam face-recognition service to open the garage for allowed faces. Deliberately honest about what is simulated (soil, daylight, PIR samples) versus what must come from real sensors.',
+    fullDesc: 'Domus is an interactive 3D digital twin of a smart home, built as an M2 SDSI Cloud & IoT mini-project: a house with a living room, garden and garage that you can walk around in, with clickable devices and quick controls. A second page acts as a remote Grafana-style client — statistics, charts, every automation setting, MQTT/CloudWatch logs and a CCTV viewer — connected to the simulator through BroadcastChannel. The architecture mirrors a real IoT stack: ESP32 nodes publish over a simulated AWS IoT Core MQTT broker, IoT rules route topics into a device shadow, Timestream, S3, DynamoDB and SNS, and a Lambda runtime handles intrusion alerts, comfort/thermostat hysteresis, garden irrigation, garage-blind motion automation and face-based access. It also keeps two live MQTT links to a real ESP32 — AWS IoT Core for telemetry and HiveMQ for retained states and /set commands shared with Sinric / Google Home — and can bridge an IP camera to a FaceCam face-recognition service to open the garage for allowed faces. Deliberately honest about what is simulated (soil, daylight, PIR samples) versus what must come from real sensors.',
     highlights: [
       'Walkable Three.js house with clickable ESP32 devices: security/PIR sensors, thermostat driving radiators + AC, smart-garden soil and valve, garage blinds, CCTV and face-gated access',
       'Simulated AWS IoT Core broker, IoT rules, Lambda runtime and Timestream/S3/DynamoDB storage, paired with a linked Grafana-style dashboard page',
