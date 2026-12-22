@@ -538,7 +538,8 @@ function certImgFallback(img) {
         <button type="button" class="langbtn" data-lang-btn="ar" aria-pressed="false">AR</button>
       </div>
 
-      <a href="Houssem_Eddine_Magra_Academic_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary hidden sm:inline-flex" data-i18n="ctaCv">CV ↗</a>
+      <a href="Houssem_Eddine_Magra_Professional_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary hidden sm:inline-flex" data-when="recruiter" data-i18n="ctaCvPro">Professional CV ↗</a>
+      <a href="Houssem_Eddine_Magra_Academic_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary hidden sm:inline-flex" data-when="researcher" data-i18n="ctaCvAcad">Academic CV ↗</a>
 
       <details class="relative sm:hidden">
         <summary class="btn btn-icon" aria-label="Menu">
@@ -616,7 +617,8 @@ function certImgFallback(img) {
           <span data-i18n="ctaView">View selected work</span>
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14m-7-7 7 7 7-7"/></svg>
         </a>
-        <a href="Houssem_Eddine_Magra_Academic_CV.pdf" target="_blank" rel="noopener" class="btn" data-i18n="ctaCvFull">Curriculum Vitæ (PDF)</a>
+        <a href="Houssem_Eddine_Magra_Professional_CV.pdf" target="_blank" rel="noopener" class="btn" data-when="recruiter" data-i18n="ctaCvFullPro">Professional CV (PDF) ↗</a>
+        <a href="Houssem_Eddine_Magra_Academic_CV.pdf" target="_blank" rel="noopener" class="btn" data-when="researcher" data-i18n="ctaCvFullAcad">Academic CV (PDF) ↗</a>
         <a href="mailto:houssemeddinemagra@gmail.com" class="btn" data-i18n="ctaEmail">Email</a>
         <a href="https://github.com/Houssemeddine-mag" target="_blank" rel="noopener noreferrer" class="btn btn-ghost mono text-[12px]">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/houssem-eddine-magra-880241343" target="_blank" rel="noopener noreferrer" class="btn btn-ghost mono text-[12px]">LinkedIn ↗</a>
@@ -1872,7 +1874,7 @@ const I18N = {
     heroRec2: 'Everything below links to real repositories — filter by domain, open a case study, or jump straight to the code.',
     heroRes1: 'My research sits where applied machine learning meets deployed systems: <strong>Transformer fine-tuning for Arabic NLP</strong> (TRIA), <strong>interpretable clinical risk modeling</strong> with SHAP, <strong>medical-image object detection</strong> (lung nodules in CT slices), and <strong>prognostics for wireless power transfer</strong> (ChargeOps&nbsp;AI). I am currently building a voice-controlled <strong>TIAGo</strong> robot in the <strong>Gazebo</strong> simulator with researchers at the University of Portsmouth.',
     heroRes2: 'Supervised at Université Constantine 2 by Prof. F. Benchikha Magra, Prof. D. Benmerzoug, Dr. N. Boudjlel, Dr. W. Ghammaz, Dr. F. Lezaar and Dr. B. Aklouche — and collaborating with <strong>Dr. Rinat Khusainov</strong> and <strong>Dr. Gueltoum Bendiab</strong> at the <strong>University of Portsmouth</strong> — with public methods, notebooks and reports.',
-    ctaView: 'View selected work', ctaCv: 'CV ↗', ctaCvFull: 'Curriculum Vitæ (PDF) ↗', ctaEmail: 'Email',
+    ctaView: 'View selected work', ctaCvPro: 'Professional CV ↗', ctaCvAcad: 'Academic CV ↗', ctaCvFullPro: 'Professional CV (PDF) ↗', ctaCvFullAcad: 'Academic CV (PDF) ↗', ctaEmail: 'Email',
     lensRec: 'Recruiter lens', lensRes: 'Researcher lens',
     workTitleRec: 'Builds &amp; production systems', workTitleRes: 'Research catalog &amp; studies',
     workSubRec: 'Filter by domain or search the stack. Open any card for architecture notes, then jump straight to the repository.',
@@ -1903,7 +1905,7 @@ const I18N = {
     heroRec2: 'Chaque élément renvoie vers un dépôt réel — filtrez par domaine, ouvrez une étude de cas, ou allez directement au code.',
     heroRes1: 'Ma recherche se situe là où le machine learning appliqué rencontre les systèmes déployés : <strong>fine-tuning de Transformers pour le NLP arabe</strong> (TRIA), <strong>modélisation de risque clinique interprétable</strong> avec SHAP, <strong>détection d\u2019objets en imagerie médicale</strong> (nodules pulmonaires sur coupes TDM) et <strong>pronostics pour le transfert de puissance sans fil</strong> (ChargeOps&nbsp;AI). Je travaille actuellement à un robot <strong>TIAGo</strong> commandé par voix dans le simulateur <strong>Gazebo</strong> avec des chercheurs de l\u2019Université de Portsmouth.',
     heroRes2: 'Encadré à l\u2019Université Constantine 2 par Pr. F. Benchikha Magra, Pr. D. Benmerzoug, Dr N. Boudjlel, Dr W. Ghammaz, Dr F. Lezaar et Dr B. Aklouche — et en collaboration avec <strong>Dr. Rinat Khusainov</strong> et <strong>Dr. Gueltoum Bendiab</strong> de l\u2019<strong>Université de Portsmouth</strong> — avec méthodes, notebooks et rapports publics.',
-    ctaView: 'Voir les travaux', ctaCv: 'CV ↗', ctaCvFull: 'CV (PDF) ↗', ctaEmail: 'Email',
+    ctaView: 'Voir les travaux', ctaCvPro: 'CV professionnel ↗', ctaCvAcad: 'CV académique ↗', ctaCvFullPro: 'CV professionnel (PDF) ↗', ctaCvFullAcad: 'CV académique (PDF) ↗', ctaEmail: 'Email',
     lensRec: 'Vue recruteur', lensRes: 'Vue chercheur',
     workTitleRec: 'Réalisations &amp; systèmes en production', workTitleRes: 'Catalogue de recherche &amp; études',
     workSubRec: 'Filtrez par domaine ou cherchez une technologie. Ouvrez une carte pour l\u2019architecture, puis accédez au dépôt.',
@@ -1934,7 +1936,7 @@ const I18N = {
     heroRec2: 'كل الأعمال أدناه تربط بمستودعات حقيقية — رشّح حسب المجال أو انتقل مباشرة إلى الكود.',
     heroRes1: 'بحثي عند التقاطع بين تعلّم الآلة التطبيقي والأنظمة المُنفَّذة: <strong>ضبط Transformers للغة العربية</strong> (TRIA)، و<strong>نمذجة الخطر السريري القابلة للتفسير</strong> باستخدام SHAP، و<strong>كشف الأجسام في التصوير الطبي</strong> (عقيدات الرئة في مقاطع الأشعة المقطعية)، و<strong>توقع العمر التشغيلي لنقل الطاقة اللاسلكي</strong> (ChargeOps AI). أعمل حالياً على روبوت <strong>TIAGo</strong> يتم التحكم به بالصوت داخل محاكي <strong>Gazebo</strong> مع باحثين من جامعة بورتسموث.',
     heroRes2: 'بإشراف جامعة قسنطينة 2: أ. فوزية بن شيخة مقرة، أ. جمال بن مرزوق، د. ندى بوجلال، د. وفاء غماز، د. فوزي العزار، د. بلال عكلوش — بالتعاون مع <strong>د. رينات خوساينوف</strong> و<strong>د. قولتوم بيندياب</strong> من <strong>جامعة بورتسموث</strong> — مع طرائق ودفاتر وتقارير مفتوحة.',
-    ctaView: 'اطّلع على الأعمال', ctaCv: 'CV ↗', ctaCvFull: 'السيرة الذاتية (PDF) ↗', ctaEmail: 'بريد',
+    ctaView: 'اطّلع على الأعمال', ctaCvPro: 'السيرة المهنية ↗', ctaCvAcad: 'السيرة الأكاديمية ↗', ctaCvFullPro: 'السيرة المهنية (PDF) ↗', ctaCvFullAcad: 'السيرة الأكاديمية (PDF) ↗', ctaEmail: 'بريد',
     lensRec: 'منظور المُوظِّف', lensRes: 'منظور الباحث',
     workTitleRec: 'منظومات وأعمال في الإنتاج', workTitleRes: 'فهرس الأبحاث والدراسات',
     workSubRec: 'رشّح حسب المجال أو ابحث في التقنيات. افتح أي بطاقة لمعرفة تفاصيل المعمارية ثم انتقل إلى المستودع.',

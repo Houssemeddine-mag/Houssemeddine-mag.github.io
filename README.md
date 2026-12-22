@@ -24,7 +24,7 @@ A site-wide segmented switch in the header (persisted in `localStorage`) retunes
 - **Complete 28-project catalog** covering AI/ML research, diagnostics &amp; AI tooling (TRIA, Clinical Risk Modeling, Lung Nodule Detection in CT Images, NTIC Telecom BI, ChargeOps AI &amp; Sys, Sam Code, JeTeTeach AI), vision (Handzy, DAC), AI gesture & EdTech (TechGraden), full stack & distributed (ItFits, Penguin Deals, Nexus NFC, NaviJam, QR generator, Rif Connect 2.0, AWS-Master, Smart Home++, Hedwig, Al-Amira, Online Store API, Kafka, gRPC…).
 - **Trilingual interface (EN / FR / AR with RTL support)** and `prefers-reduced-motion` support.
 - **SEO basics**: canonical URL, Open Graph tags, and JSON-LD `Person` structured data.
-- **CV**: the primary CV ships as **`Houssem_Eddine_Magra_Academic_CV.pdf`** — the header button and hero CTA open it directly in a new tab. Legacy `cv.html`, `Houssem_Eddine_Magra_CV.pdf` and `houssemos.html` remain in the repo for reference.
+- **CVs**: two up-to-date PDFs ship with the site — **`Houssem_Eddine_Magra_Professional_CV.pdf`** (shown in the recruiter lens) and **`Houssem_Eddine_Magra_Academic_CV.pdf`** (shown in the researcher lens). The header button and hero CTA switch automatically with the lens and open the matching PDF in a new tab. Legacy `cv.html` and `houssemos.html` remain in the repo for reference.
 - **Certificate gallery (13 verified scans)**: every credential is displayed as its real document, stored under `assets/` (`assets/Stage`, `assets/Informatique`, `assets/English`, `assets/management`, `assets/other`). Image scans open in a keyboard-navigable lightbox (←/→/Esc); PDFs open in a new tab. The set covers: the Licence degree (Université Constantine 2 · Génie logiciel, 2025), the RiF′25 conference-app certificate, the Ooredoo internship attestation (2026), Kaggle Python (2024), Saylor CS101 & CS205, the Mozilla Campus Club Databases appreciation (2023/24), the AWS Academy Cloud Foundations grade report (`assets/Informatique/aws/`), ULC English B2 (2025), Canva Teacher Essentials, TEFL 120h, Strategic Planning in the AI Age, and a Forsa jury certificate.
 - **Badges carousel**: a dedicated section (separate from certifications) with an auto-advancing, labelled carousel of earned badges — AWS Academy Cloud Foundations, Google Cloud Introduction to Machine Learning, and AWS Educate Introduction to Generative AI. It supports arrows, dots, keyboard and swipe, pauses on hover/focus, and disables autoplay under `prefers-reduced-motion`.
 
@@ -33,7 +33,7 @@ A site-wide segmented switch in the header (persisted in `localStorage`) retunes
 ```bash
 git clone https://github.com/Houssemeddine-mag/Houssemeddine-mag.github.io.git
 cd Houssemeddine-mag.github.io
-# Copy index.html, cv.html, houssemos.html, Houssem_Eddine_Magra_Academic_CV.pdf, README.md, .nojekyll and the assets/ folder here
+# Copy index.html, cv.html, houssemos.html, Houssem_Eddine_Magra_Professional_CV.pdf, Houssem_Eddine_Magra_Academic_CV.pdf, README.md, .nojekyll and the assets/ folder here
 git add .
 git commit -m "feat: editorial redesign with bridge mark, ledger palette, and recruiter/researcher lens"
 git push origin main
